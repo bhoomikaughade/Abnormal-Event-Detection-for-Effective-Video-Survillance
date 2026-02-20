@@ -1,6 +1,6 @@
 Pre-Required software
 
-1. Python 2.7x
+1. Python 3
 2. Modules
 	- opencv
 	- numpy
